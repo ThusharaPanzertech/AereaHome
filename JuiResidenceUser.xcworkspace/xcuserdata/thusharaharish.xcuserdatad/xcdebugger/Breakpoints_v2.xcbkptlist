@@ -1,0 +1,2190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "127FC61E-20AB-460E-BBE7-2737F012210B"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "7378D298-15F3-4525-9282-DC0F465007B1"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/Payment/InvoiceSummaryTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "478"
+            endingLineNumber = "478"
+            landmarkName = "actionPay(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2112984B-7376-4E1C-8BD8-DC92F6B2C3BB"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/Payment/InvoiceSummaryTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "481"
+            endingLineNumber = "481"
+            landmarkName = "actionPay(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "343"
+            endingLineNumber = "343"
+            landmarkName = "getVisitorDetail(id:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - c48d3bcf36e5e944"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "342"
+                  endingLineNumber = "342"
+                  offsetFromSymbolStart = "544">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - 25c99964c1b35bc9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "342"
+                  endingLineNumber = "342"
+                  offsetFromSymbolStart = "228">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - c48d3bcf36e5e96b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "343"
+                  endingLineNumber = "343"
+                  offsetFromSymbolStart = "544">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - 25c99964c1b35be6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "343"
+                  endingLineNumber = "343"
+                  offsetFromSymbolStart = "228">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - f96e9f25169bd639"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "343"
+                  endingLineNumber = "343"
+                  offsetFromSymbolStart = "544">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - 182a3d8ee1cd64b4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "343"
+                  endingLineNumber = "343"
+                  offsetFromSymbolStart = "228">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - 182a3d8ee1cd64b4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "343"
+                  endingLineNumber = "343"
+                  offsetFromSymbolStart = "192">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - fd881000a39188b9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "343"
+                  endingLineNumber = "343"
+                  offsetFromSymbolStart = "544">
+               </Location>
+               <Location
+                  uuid = "2827F8DC-DEE0-48A7-81F6-683DEFA9A45E - 1cccb2ab54c73a34"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getVisitorDetail(id: Swift.Int) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "343"
+                  endingLineNumber = "343"
+                  offsetFromSymbolStart = "192">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "361B3ECA-0AB4-4702-8DCA-E57F7EBB044F"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "967"
+            endingLineNumber = "967"
+            landmarkName = "handleTap(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "361B3ECA-0AB4-4702-8DCA-E57F7EBB044F - 85bc44eecf8cf02e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DataSource_Notifications.handleTap(Swift.Optional&lt;__C.UITapGestureRecognizer&gt;) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "959"
+                  endingLineNumber = "959"
+                  offsetFromSymbolStart = "7048">
+               </Location>
+               <Location
+                  uuid = "361B3ECA-0AB4-4702-8DCA-E57F7EBB044F - 85bc44eecf8cf02e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DataSource_Notifications.handleTap(Swift.Optional&lt;__C.UITapGestureRecognizer&gt;) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "959"
+                  endingLineNumber = "959"
+                  offsetFromSymbolStart = "4684">
+               </Location>
+               <Location
+                  uuid = "361B3ECA-0AB4-4702-8DCA-E57F7EBB044F - b85fe004eff2295c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DataSource_Notifications.handleTap(Swift.Optional&lt;__C.UITapGestureRecognizer&gt;) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "959"
+                  endingLineNumber = "959"
+                  offsetFromSymbolStart = "4684">
+               </Location>
+               <Location
+                  uuid = "361B3ECA-0AB4-4702-8DCA-E57F7EBB044F - b85fe004eff2295c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DataSource_Notifications.handleTap(Swift.Optional&lt;__C.UITapGestureRecognizer&gt;) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "959"
+                  endingLineNumber = "959"
+                  offsetFromSymbolStart = "4648">
+               </Location>
+               <Location
+                  uuid = "361B3ECA-0AB4-4702-8DCA-E57F7EBB044F - b85fe004eff22854"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DataSource_Notifications.handleTap(Swift.Optional&lt;__C.UITapGestureRecognizer&gt;) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "967"
+                  endingLineNumber = "967"
+                  offsetFromSymbolStart = "4648">
+               </Location>
+               <Location
+                  uuid = "361B3ECA-0AB4-4702-8DCA-E57F7EBB044F - bcb96f215af815d4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DataSource_Notifications.handleTap(Swift.Optional&lt;__C.UITapGestureRecognizer&gt;) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "967"
+                  endingLineNumber = "967"
+                  offsetFromSymbolStart = "4648">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9EE7264F-978E-4A43-A56D-ED3BBD34E38C"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "537"
+            endingLineNumber = "537"
+            landmarkName = "checkAppointmentStatus(type:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "9EE7264F-978E-4A43-A56D-ED3BBD34E38C - 7a0d3811bd2e4763"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DefectsListTableViewController.checkAppointmentStatus(type: JuiResidenceUser.Appointment) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "521"
+                  endingLineNumber = "521"
+                  offsetFromSymbolStart = "544">
+               </Location>
+               <Location
+                  uuid = "9EE7264F-978E-4A43-A56D-ED3BBD34E38C - 9a728f8a5ec09f16"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.DefectsListTableViewController.checkAppointmentStatus(type: JuiResidenceUser.Appointment) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "521"
+                  endingLineNumber = "521"
+                  offsetFromSymbolStart = "224">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F682FF74-DBF9-453E-A702-614679159914"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Modal/Service Manager/ApiService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "3927"
+            endingLineNumber = "3927"
+            landmarkName = "getDecryptedString(parameters:completion:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - 1a35ab57fa74b9fc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3900"
+                  endingLineNumber = "3900"
+                  offsetFromSymbolStart = "76">
+               </Location>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - c24d57576f97a671"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Alamofire.DataResponse&lt;Any&gt;&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3900"
+                  endingLineNumber = "3900"
+                  offsetFromSymbolStart = "304">
+               </Location>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - c170fc046aca6425"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3900"
+                  endingLineNumber = "3900"
+                  offsetFromSymbolStart = "76">
+               </Location>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - 19080004ff297ba8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Alamofire.DataResponse&lt;Any&gt;&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3900"
+                  endingLineNumber = "3900"
+                  offsetFromSymbolStart = "304">
+               </Location>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - c170fc046aca58a2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3927"
+                  endingLineNumber = "3927"
+                  offsetFromSymbolStart = "76">
+               </Location>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - 19080004ff29472f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Alamofire.DataResponse&lt;Any&gt;&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3927"
+                  endingLineNumber = "3927"
+                  offsetFromSymbolStart = "304">
+               </Location>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - aec50ceb4e7421f1"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3927"
+                  endingLineNumber = "3927"
+                  offsetFromSymbolStart = "76">
+               </Location>
+               <Location
+                  uuid = "F682FF74-DBF9-453E-A702-614679159914 - 76bdf0ebdb973e7c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Alamofire.DataResponse&lt;Any&gt;&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in static JuiResidenceUser.ApiService.getDecryptedString(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, completion: (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Modal/Service%20Manager/ApiService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "3927"
+                  endingLineNumber = "3927"
+                  offsetFromSymbolStart = "304">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8FB0890B-D792-4840-BB89-C5082A999AAC"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/View/PopUpMenuView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "207"
+            endingLineNumber = "207"
+            landmarkName = "collectionView(_:numberOfItemsInSection:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5D331B79-8792-4184-AA43-9D7D3659A816"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "212"
+            endingLineNumber = "212"
+            landmarkName = "submitDefects()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 2c7a357ec513b265"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "211"
+                  endingLineNumber = "211"
+                  offsetFromSymbolStart = "5168">
+               </Location>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 7ce0288f45ccaa28"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "211"
+                  endingLineNumber = "211"
+                  offsetFromSymbolStart = "188">
+               </Location>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 72a7427b434c423c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "211"
+                  endingLineNumber = "211"
+                  offsetFromSymbolStart = "5168">
+               </Location>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 223d5f8ac3935a71"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "211"
+                  endingLineNumber = "211"
+                  offsetFromSymbolStart = "188">
+               </Location>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 72a7427b434c4203"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "212"
+                  endingLineNumber = "212"
+                  offsetFromSymbolStart = "5168">
+               </Location>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 223d5f8ac3935a4e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "212"
+                  endingLineNumber = "212"
+                  offsetFromSymbolStart = "188">
+               </Location>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 4dda72a025e6e574"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "212"
+                  endingLineNumber = "212"
+                  offsetFromSymbolStart = "5168">
+               </Location>
+               <Location
+                  uuid = "5D331B79-8792-4184-AA43-9D7D3659A816 - 1d406f51a539fd39"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.DefectsListTableViewController.submitDefects() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/DefectsListTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "212"
+                  endingLineNumber = "212"
+                  offsetFromSymbolStart = "188">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A0AC290B-2572-49EA-978A-9BB1275B2A02"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/Payment/InvoiceDetailTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "267"
+            endingLineNumber = "267"
+            landmarkName = "actionPay(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "296CDD2B-8DDE-4F39-B5B0-46001DC90C65"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/Payment/InvoiceDetailTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "270"
+            endingLineNumber = "270"
+            landmarkName = "actionPay(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C57224AF-DA0F-4038-BE49-863E4B7D4C74"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1281"
+            endingLineNumber = "1281"
+            landmarkName = "getFacilityType()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "C57224AF-DA0F-4038-BE49-863E4B7D4C74 - 71ee55bc9c111feb"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1256"
+                  endingLineNumber = "1256"
+                  offsetFromSymbolStart = "2416">
+               </Location>
+               <Location
+                  uuid = "C57224AF-DA0F-4038-BE49-863E4B7D4C74 - 71ee55bc9c111fca"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1255"
+                  endingLineNumber = "1255"
+                  offsetFromSymbolStart = "2300">
+               </Location>
+               <Location
+                  uuid = "C57224AF-DA0F-4038-BE49-863E4B7D4C74 - 6f67f3d43ccf6fd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1280"
+                  endingLineNumber = "1280"
+                  offsetFromSymbolStart = "2300">
+               </Location>
+               <Location
+                  uuid = "C57224AF-DA0F-4038-BE49-863E4B7D4C74 - 6f67f3d43ccf6fd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1280"
+                  endingLineNumber = "1280"
+                  offsetFromSymbolStart = "2224">
+               </Location>
+               <Location
+                  uuid = "C57224AF-DA0F-4038-BE49-863E4B7D4C74 - 6f67f3d43ccf692"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1281"
+                  endingLineNumber = "1281"
+                  offsetFromSymbolStart = "2224">
+               </Location>
+               <Location
+                  uuid = "C57224AF-DA0F-4038-BE49-863E4B7D4C74 - 6d8b95f6612f3da0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1281"
+                  endingLineNumber = "1281"
+                  offsetFromSymbolStart = "2224">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A02E412F-C5CC-4E46-800D-0955E8018818"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1284"
+            endingLineNumber = "1284"
+            landmarkName = "getFacilityType()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "A02E412F-C5CC-4E46-800D-0955E8018818 - 71ee55bc9c111fa9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1258"
+                  endingLineNumber = "1258"
+                  offsetFromSymbolStart = "2508">
+               </Location>
+               <Location
+                  uuid = "A02E412F-C5CC-4E46-800D-0955E8018818 - 71ee55bc9c111fa9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1258"
+                  endingLineNumber = "1258"
+                  offsetFromSymbolStart = "2416">
+               </Location>
+               <Location
+                  uuid = "A02E412F-C5CC-4E46-800D-0955E8018818 - 6f67f3d43ccf150"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1283"
+                  endingLineNumber = "1283"
+                  offsetFromSymbolStart = "2416">
+               </Location>
+               <Location
+                  uuid = "A02E412F-C5CC-4E46-800D-0955E8018818 - 6f67f3d43ccf150"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1283"
+                  endingLineNumber = "1283"
+                  offsetFromSymbolStart = "2340">
+               </Location>
+               <Location
+                  uuid = "A02E412F-C5CC-4E46-800D-0955E8018818 - 6f67f3d43ccf171"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1284"
+                  endingLineNumber = "1284"
+                  offsetFromSymbolStart = "2340">
+               </Location>
+               <Location
+                  uuid = "A02E412F-C5CC-4E46-800D-0955E8018818 - 6d8b95f6612f3c07"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.getFacilityType() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1284"
+                  endingLineNumber = "1284"
+                  offsetFromSymbolStart = "2340">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "76EBF76B-2D90-4807-BCF0-8050DC44A4D6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1097"
+            endingLineNumber = "1097"
+            landmarkName = "validateBooking()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "76EBF76B-2D90-4807-BCF0-8050DC44A4D6 - b1a25b965d66bf93"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1096"
+                  endingLineNumber = "1096"
+                  offsetFromSymbolStart = "544">
+               </Location>
+               <Location
+                  uuid = "76EBF76B-2D90-4807-BCF0-8050DC44A4D6 - b1a25b965d66b84c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1097"
+                  endingLineNumber = "1097"
+                  offsetFromSymbolStart = "544">
+               </Location>
+               <Location
+                  uuid = "76EBF76B-2D90-4807-BCF0-8050DC44A4D6 - dadfb15d7f85455e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1097"
+                  endingLineNumber = "1097"
+                  offsetFromSymbolStart = "544">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "781E6064-5F9F-412E-95B4-337D5EDCFABA"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "770"
+            endingLineNumber = "770"
+            landmarkName = "createOPN_Customer()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1B3439CD-203A-4DF5-A52A-63A305957AE6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Modal/Service Manager/ApiService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1194"
+            endingLineNumber = "1194"
+            landmarkName = "create_OPNCustomer(parameters:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "CE432F47-D551-475C-A837-5406E00D7BED"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Modal/Service Manager/ApiService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1198"
+            endingLineNumber = "1198"
+            landmarkName = "create_OPNCustomer(parameters:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B209969B-C022-4E35-B3BA-F14FA68888F8"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1118"
+            endingLineNumber = "1118"
+            landmarkName = "validateBooking()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "B209969B-C022-4E35-B3BA-F14FA68888F8 - 4415f4f448c411c2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1117"
+                  endingLineNumber = "1117"
+                  offsetFromSymbolStart = "1344">
+               </Location>
+               <Location
+                  uuid = "B209969B-C022-4E35-B3BA-F14FA68888F8 - 4415f4f448c411a3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1118"
+                  endingLineNumber = "1118"
+                  offsetFromSymbolStart = "1344">
+               </Location>
+               <Location
+                  uuid = "B209969B-C022-4E35-B3BA-F14FA68888F8 - 2f681e3f6a27ec91"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1118"
+                  endingLineNumber = "1118"
+                  offsetFromSymbolStart = "1344">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "34B88870-CA56-4237-9A8D-AB9F9704F3CB"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1121"
+            endingLineNumber = "1121"
+            landmarkName = "validateBooking()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "34B88870-CA56-4237-9A8D-AB9F9704F3CB - 4415f4f448c41061"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1120"
+                  endingLineNumber = "1120"
+                  offsetFromSymbolStart = "1380">
+               </Location>
+               <Location
+                  uuid = "34B88870-CA56-4237-9A8D-AB9F9704F3CB - 4415f4f448c4104e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1121"
+                  endingLineNumber = "1121"
+                  offsetFromSymbolStart = "1380">
+               </Location>
+               <Location
+                  uuid = "34B88870-CA56-4237-9A8D-AB9F9704F3CB - 2f681e3f6a27eb3c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.FacilityBookingTableViewController.validateBooking() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/FacilityBookingTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1121"
+                  endingLineNumber = "1121"
+                  offsetFromSymbolStart = "1380">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F9690374-735D-4E13-B533-B8D803E11A99"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/CreditCardListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "893"
+            endingLineNumber = "893"
+            landmarkName = "choosePaymentMethodDidComplete(with:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E68FC1BC-95B7-4D90-A541-0908A8A2B4D1"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/View/ReportView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "47"
+            endingLineNumber = "47"
+            landmarkName = "showInView(_:title:remtitle:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "E68FC1BC-95B7-4D90-A541-0908A8A2B4D1 - 5e43482d9bfe4ab1"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.ReportView.showInView(_: Swift.Optional&lt;__C.UIView&gt;, title: Swift.String, remtitle: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/View/ReportView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "416">
+               </Location>
+               <Location
+                  uuid = "E68FC1BC-95B7-4D90-A541-0908A8A2B4D1 - e40375f86183aa2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "implicit closure #2 () -&gt; Swift.String in implicit closure #1 (Swift.String) -&gt; () -&gt; Swift.String in JuiResidenceUser.ReportView.showInView(_: Swift.Optional&lt;__C.UIView&gt;, title: Swift.String, remtitle: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/View/ReportView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "48">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "CF07162D-13FC-4A7B-8A5C-EDCF90FC54F2"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "620"
+            endingLineNumber = "620"
+            landmarkName = "application(_:didReceiveRemoteNotification:fetchCompletionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "CF07162D-13FC-4A7B-8A5C-EDCF90FC54F2 - 9ddb4f0a21b60f41"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.application(_: __C.UIApplication, didReceiveRemoteNotification: Swift.Dictionary&lt;Swift.AnyHashable, Any&gt;, fetchCompletionHandler: (__C.UIBackgroundFetchResult) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "620"
+                  endingLineNumber = "620"
+                  offsetFromSymbolStart = "2964">
+               </Location>
+               <Location
+                  uuid = "CF07162D-13FC-4A7B-8A5C-EDCF90FC54F2 - ad80ca3fc59430aa"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "function signature specialization &lt;Arg[5] = Value Promoted from Box&gt; of closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.AppDelegate.application(_: __C.UIApplication, didReceiveRemoteNotification: Swift.Dictionary&lt;Swift.AnyHashable, Any&gt;, fetchCompletionHandler: (__C.UIBackgroundFetchResult) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "620"
+                  endingLineNumber = "620"
+                  offsetFromSymbolStart = "268">
+               </Location>
+               <Location
+                  uuid = "CF07162D-13FC-4A7B-8A5C-EDCF90FC54F2 - 9ddb4f0a21b60f41"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.application(_: __C.UIApplication, didReceiveRemoteNotification: Swift.Dictionary&lt;Swift.AnyHashable, Any&gt;, fetchCompletionHandler: (__C.UIBackgroundFetchResult) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "620"
+                  endingLineNumber = "620"
+                  offsetFromSymbolStart = "2524">
+               </Location>
+               <Location
+                  uuid = "CF07162D-13FC-4A7B-8A5C-EDCF90FC54F2 - 8493d5a97978ca6a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.application(_: __C.UIApplication, didReceiveRemoteNotification: Swift.Dictionary&lt;Swift.AnyHashable, Any&gt;, fetchCompletionHandler: (__C.UIBackgroundFetchResult) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "620"
+                  endingLineNumber = "620"
+                  offsetFromSymbolStart = "2524">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "56F8C5FC-D596-41D0-88E0-6E0BA21B60CA"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1150"
+            endingLineNumber = "1150"
+            landmarkName = "userNotificationCenter(_:didReceive:withCompletionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "56F8C5FC-D596-41D0-88E0-6E0BA21B60CA - 9d000a848df31edf"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.userNotificationCenter(_: __C.UNUserNotificationCenter, didReceive: __C.UNNotificationResponse, withCompletionHandler: () -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1150"
+                  endingLineNumber = "1150"
+                  offsetFromSymbolStart = "6656">
+               </Location>
+               <Location
+                  uuid = "56F8C5FC-D596-41D0-88E0-6E0BA21B60CA - 3b49bdb8cadbc4fc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "function signature specialization &lt;Arg[5] = Value Promoted from Box&gt; of closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.AppDelegate.userNotificationCenter(_: __C.UNUserNotificationCenter, didReceive: __C.UNNotificationResponse, withCompletionHandler: () -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1150"
+                  endingLineNumber = "1150"
+                  offsetFromSymbolStart = "268">
+               </Location>
+               <Location
+                  uuid = "56F8C5FC-D596-41D0-88E0-6E0BA21B60CA - 9d000a848df31edf"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.userNotificationCenter(_: __C.UNUserNotificationCenter, didReceive: __C.UNNotificationResponse, withCompletionHandler: () -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1150"
+                  endingLineNumber = "1150"
+                  offsetFromSymbolStart = "6216">
+               </Location>
+               <Location
+                  uuid = "56F8C5FC-D596-41D0-88E0-6E0BA21B60CA - 84489027d53d5030"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.userNotificationCenter(_: __C.UNUserNotificationCenter, didReceive: __C.UNNotificationResponse, withCompletionHandler: () -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1150"
+                  endingLineNumber = "1150"
+                  offsetFromSymbolStart = "6216">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1770DC89-30A4-41DA-A016-3A49E4BDD1CE"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Modal/Service Manager/ApiService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "178"
+            endingLineNumber = "178"
+            landmarkName = "updateNotificationSettings(parameters:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A9A12920-E619-481C-97B5-94FF169FAA19"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "296"
+            endingLineNumber = "296"
+            landmarkName = "getDefectDetails(id:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "A9A12920-E619-481C-97B5-94FF169FAA19 - ae737f4b151a1e51"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getDefectDetails(id: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "296"
+                  endingLineNumber = "296"
+                  offsetFromSymbolStart = "6812">
+               </Location>
+               <Location
+                  uuid = "A9A12920-E619-481C-97B5-94FF169FAA19 - ae737f4b151a1e51"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getDefectDetails(id: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "296"
+                  endingLineNumber = "296"
+                  offsetFromSymbolStart = "7740">
+               </Location>
+               <Location
+                  uuid = "A9A12920-E619-481C-97B5-94FF169FAA19 - ae737f4b151a1e51"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getDefectDetails(id: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "296"
+                  endingLineNumber = "296"
+                  offsetFromSymbolStart = "7632">
+               </Location>
+               <Location
+                  uuid = "A9A12920-E619-481C-97B5-94FF169FAA19 - aa95f06ea01054d1"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getDefectDetails(id: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "296"
+                  endingLineNumber = "296"
+                  offsetFromSymbolStart = "6812">
+               </Location>
+               <Location
+                  uuid = "A9A12920-E619-481C-97B5-94FF169FAA19 - aa95f06ea01054d1"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.NotificationsTableViewController.getDefectDetails(id: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "296"
+                  endingLineNumber = "296"
+                  offsetFromSymbolStart = "7632">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1C21914A-F6E5-4166-B319-7FD619EC3A83"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "292"
+            endingLineNumber = "292"
+            landmarkName = "getDefectDetails(id:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "94F54F37-611C-4CDA-B33D-650F48E47451"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/NotificationsTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "289"
+            endingLineNumber = "289"
+            landmarkName = "getDefectDetails(id:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5B255041-5AF4-45C2-8560-441BC2FA2972"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/VisitorsDetailsTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "215"
+            endingLineNumber = "215"
+            landmarkName = "tableView(_:heightForRowAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3DC88F80-C3D5-4F40-ADFD-FA81F4FE7863"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/SignInViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "219"
+            endingLineNumber = "219"
+            landmarkName = "getUserInfo(userId:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "3DC88F80-C3D5-4F40-ADFD-FA81F4FE7863 - 780d52f8e80caf63"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.SignInViewController.getUserInfo(userId: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/SignInViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "220"
+                  endingLineNumber = "220"
+                  offsetFromSymbolStart = "180460">
+               </Location>
+               <Location
+                  uuid = "3DC88F80-C3D5-4F40-ADFD-FA81F4FE7863 - 780d52f8e80caf5c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.SignInViewController.getUserInfo(userId: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/SignInViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "219"
+                  endingLineNumber = "219"
+                  offsetFromSymbolStart = "180388">
+               </Location>
+               <Location
+                  uuid = "3DC88F80-C3D5-4F40-ADFD-FA81F4FE7863 - 913b8c3fc839242a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.SignInViewController.getUserInfo(userId: Swift.String) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/SignInViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "219"
+                  endingLineNumber = "219"
+                  offsetFromSymbolStart = "180388">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B1B982A7-9B65-43E7-A022-1FAD979FEB34"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/HomeTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "796"
+            endingLineNumber = "796"
+            landmarkName = "getUserInfo()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C4B4F0D5-2EE1-4C98-ADD9-C4E6AAC73080"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/HomeTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "158"
+            endingLineNumber = "158"
+            landmarkName = "getUnitListForUser(isToRefresh:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "C4B4F0D5-2EE1-4C98-ADD9-C4E6AAC73080 - 8423264358031506"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.HomeTableViewController.getUnitListForUser(isToRefresh: Swift.Bool) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/HomeTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "158"
+                  endingLineNumber = "158"
+                  offsetFromSymbolStart = "792">
+               </Location>
+               <Location
+                  uuid = "C4B4F0D5-2EE1-4C98-ADD9-C4E6AAC73080 - f74c376b8588c95a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.HomeTableViewController.getUnitListForUser(isToRefresh: Swift.Bool) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/HomeTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "158"
+                  endingLineNumber = "158"
+                  offsetFromSymbolStart = "312">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "236BA718-2BB4-47BF-8928-2306460A96AF"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "841"
+            endingLineNumber = "841"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "236BA718-2BB4-47BF-8928-2306460A96AF - a625d40e732a5741"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.userNotificationCenter(_: __C.UNUserNotificationCenter, willPresent: __C.UNNotification, withCompletionHandler: (__C.UNNotificationPresentationOptions) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "841"
+                  endingLineNumber = "841"
+                  offsetFromSymbolStart = "5976">
+               </Location>
+               <Location
+                  uuid = "236BA718-2BB4-47BF-8928-2306460A96AF - a625d40e732a5741"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.AppDelegate.userNotificationCenter(_: __C.UNUserNotificationCenter, willPresent: __C.UNNotification, withCompletionHandler: (__C.UNNotificationPresentationOptions) -&gt; ()) -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "841"
+                  endingLineNumber = "841"
+                  offsetFromSymbolStart = "6348">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9A717481-ECCF-4B50-9E21-B0BA4B991F87"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "888"
+            endingLineNumber = "888"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "7CB00BE7-897A-4A6D-B203-496A2B585D88"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "839"
+            endingLineNumber = "839"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "87B91B60-25BC-455F-A1EC-6C2E6D138DA2"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "636"
+            endingLineNumber = "636"
+            landmarkName = "application(_:didReceiveRemoteNotification:fetchCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9CC20067-B33E-4C8D-A102-0E3D6D61C6F0"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "639"
+            endingLineNumber = "639"
+            landmarkName = "application(_:didReceiveRemoteNotification:fetchCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E8A32F36-E509-415E-858D-BBD481887952"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "656"
+            endingLineNumber = "656"
+            landmarkName = "application(_:didReceiveRemoteNotification:fetchCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "08A249EE-A775-4EDA-9CAE-E43CD34857F0"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "660"
+            endingLineNumber = "660"
+            landmarkName = "application(_:didReceiveRemoteNotification:fetchCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "7C4F0C45-B128-41F5-8B40-999190EEED36"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "663"
+            endingLineNumber = "663"
+            landmarkName = "application(_:didReceiveRemoteNotification:fetchCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3EACB291-1C6E-47E9-8024-CFB41B6A2EEF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "855"
+            endingLineNumber = "855"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8611288E-811D-40C4-90F7-655C5B80B698"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "858"
+            endingLineNumber = "858"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "6DE0BD92-7C6A-498E-B2FE-3429CADDA0A6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "875"
+            endingLineNumber = "875"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A60BB96E-509B-4330-A83F-965B6369A11A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "879"
+            endingLineNumber = "879"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "0E3A28B7-58D6-4F39-A102-8FC1A2504EAE"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "882"
+            endingLineNumber = "882"
+            landmarkName = "userNotificationCenter(_:willPresent:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F0DABB83-2817-486A-AC50-39AB85C6A0A4"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1168"
+            endingLineNumber = "1168"
+            landmarkName = "userNotificationCenter(_:didReceive:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B1697943-CC9C-4991-9F3B-6174CB49217A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1171"
+            endingLineNumber = "1171"
+            landmarkName = "userNotificationCenter(_:didReceive:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3AD91FED-2EA3-4AA7-B0CB-327E0C38C156"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1187"
+            endingLineNumber = "1187"
+            landmarkName = "userNotificationCenter(_:didReceive:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "EDC335DB-EC12-431D-8763-D2DED6D155C7"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1191"
+            endingLineNumber = "1191"
+            landmarkName = "userNotificationCenter(_:didReceive:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9E322A1A-802A-487A-9BDD-1A028FA2AB23"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1195"
+            endingLineNumber = "1195"
+            landmarkName = "userNotificationCenter(_:didReceive:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "76058ACE-4105-449E-A373-E04DDDE009AD"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1198"
+            endingLineNumber = "1198"
+            landmarkName = "userNotificationCenter(_:didReceive:withCompletionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "EAF9295A-2B48-461B-B0CB-0BEB3C7E78D1"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/Payment/PDFViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "16"
+            endingLineNumber = "16"
+            landmarkName = "viewDidLoad()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C2C640A7-B18D-4BFB-8E14-D50F850A9814"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/HomeTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "878"
+            endingLineNumber = "878"
+            landmarkName = "getUserthinmooinfo()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5FD07F32-D0AB-4BE3-99EB-07B8B26682A1"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/ThinmooDeviceListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "316"
+            endingLineNumber = "316"
+            landmarkName = "openDoor_Bluetooth(device:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D8616B3E-681F-4E11-8B88-FE03FC7B710C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/ThinmooDeviceListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "339"
+            endingLineNumber = "339"
+            landmarkName = "openDoor_Bluetooth(device:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "313A2012-6E83-464B-9F00-5FA865394FBD"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/ThinmooDeviceListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "301"
+            endingLineNumber = "301"
+            landmarkName = "openDoor_Bluetooth(device:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8922C56F-0513-4BD1-93BD-ACCEB142ADBD"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/ThinmooDeviceListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "276"
+            endingLineNumber = "276"
+            landmarkName = "openDoor_Bluetooth(device:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "21EC3C67-721E-4C21-B967-A87F6CC17F85"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/ThinmooDeviceListTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "305"
+            endingLineNumber = "305"
+            landmarkName = "openDoor_Bluetooth(device:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "FE55E43C-D3AF-4707-BB8A-D17541C36162"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "274"
+            endingLineNumber = "274"
+            landmarkName = "isUpdateAvailable(completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9446C4A8-E75C-4921-A7E8-D6A213BF88F8"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/VisitorReg_InitialTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "787"
+            endingLineNumber = "787"
+            landmarkName = "submitVistorInfo()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "9446C4A8-E75C-4921-A7E8-D6A213BF88F8 - d41e4bdeb97c607c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.VisitorReg_InitialTableViewController.submitVistorInfo() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/VisitorReg_InitialTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "787"
+                  endingLineNumber = "787"
+                  offsetFromSymbolStart = "14756">
+               </Location>
+               <Location
+                  uuid = "9446C4A8-E75C-4921-A7E8-D6A213BF88F8 - a073ac2b2674cde6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #4 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.VisitorReg_InitialTableViewController.submitVistorInfo() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/VisitorReg_InitialTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "787"
+                  endingLineNumber = "787"
+                  offsetFromSymbolStart = "376">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "ADEF7490-C1F3-4268-BA45-E5CDC5169BFF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "JuiResidenceUser/MVC/Controller/VisitorReg_InitialTableViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "725"
+            endingLineNumber = "725"
+            landmarkName = "submitVistorInfo()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "ADEF7490-C1F3-4268-BA45-E5CDC5169BFF - d41e4bdeb97c787a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "JuiResidenceUser.VisitorReg_InitialTableViewController.submitVistorInfo() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/VisitorReg_InitialTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "725"
+                  endingLineNumber = "725"
+                  offsetFromSymbolStart = "7804">
+               </Location>
+               <Location
+                  uuid = "ADEF7490-C1F3-4268-BA45-E5CDC5169BFF - db7eefcb96e409e6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Bool, Swift.Optional&lt;Swift.AnyObject&gt;, Swift.Optional&lt;__C.NSError&gt;) -&gt; () in JuiResidenceUser.VisitorReg_InitialTableViewController.submitVistorInfo() -&gt; ()"
+                  moduleName = "JuiResidenceUser"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/thusharaharish/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/JuiResidenceUser%203%202%20/JuiResidenceUser/MVC/Controller/VisitorReg_InitialTableViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "725"
+                  endingLineNumber = "725"
+                  offsetFromSymbolStart = "376">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

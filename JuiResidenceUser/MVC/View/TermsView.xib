@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Lato-Bold.ttf">
+            <string>Lato-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="zxZ-Kr-zgi" customClass="TermsView" customModule="JuiResidenceUser" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OVK-Ih-5Vt">
+                    <rect key="frame" x="25" y="84" width="343" height="709"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Terms &amp; Conditions" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="Ak5-Mw-FGW">
+                            <rect key="frame" x="67.666666666666671" y="30" width="207.66666666666663" height="25.333333333333329"/>
+                            <fontDescription key="fontDescription" name="Helvetica-Bold" family="Helvetica" pointSize="22"/>
+                            <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="hMO-aN-aO6">
+                            <rect key="frame" x="30" y="75.333333333333343" width="283" height="493.66666666666663"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <string key="text">Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.</string>
+                            <color key="textColor" red="0.36470588235294116" green="0.36470588235294116" blue="0.36470588235294116" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                            <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            <dataDetectorType key="dataDetectorTypes" phoneNumber="YES" link="YES"/>
+                        </textView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="H44-Wh-guE">
+                            <rect key="frame" x="30" y="634" width="283" height="50"/>
+                            <color key="backgroundColor" red="0.54901960780000003" green="0.49019607840000001" blue="0.3921568627" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="VTk-Zd-Thw"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Lato-Bold" family="Lato" pointSize="20"/>
+                            <state key="normal" title="Submit">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="actionSubmit:" destination="zxZ-Kr-zgi" eventType="primaryActionTriggered" id="hun-ho-ap5"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="poy-On-10X">
+                            <rect key="frame" x="30" y="587" width="22" height="22"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="22" id="gA4-6L-zFH"/>
+                                <constraint firstAttribute="height" constant="22" id="qEw-hx-RNf"/>
+                            </constraints>
+                            <state key="normal" image="unchecked"/>
+                            <state key="selected" image="checked"/>
+                            <connections>
+                                <action selector="actionCheck:" destination="zxZ-Kr-zgi" eventType="primaryActionTriggered" id="Enz-Vd-vuT"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="I agree to the terms and conditions " textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MT3-Au-2QQ">
+                            <rect key="frame" x="62" y="589.66666666666663" width="251" height="17"/>
+                            <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="14"/>
+                            <color key="textColor" red="0.36470588240000001" green="0.36470588240000001" blue="0.36470588240000001" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="hMO-aN-aO6" firstAttribute="top" secondItem="Ak5-Mw-FGW" secondAttribute="bottom" constant="20" id="2dW-wM-RbP"/>
+                        <constraint firstItem="MT3-Au-2QQ" firstAttribute="centerY" secondItem="poy-On-10X" secondAttribute="centerY" id="7Od-cd-ygW"/>
+                        <constraint firstItem="MT3-Au-2QQ" firstAttribute="leading" secondItem="poy-On-10X" secondAttribute="trailing" constant="10" id="ArV-2U-tdh"/>
+                        <constraint firstItem="poy-On-10X" firstAttribute="leading" secondItem="OVK-Ih-5Vt" secondAttribute="leading" constant="30" id="E9S-2S-iPD"/>
+                        <constraint firstAttribute="trailing" secondItem="hMO-aN-aO6" secondAttribute="trailing" constant="30" id="EeV-Yf-tqr"/>
+                        <constraint firstAttribute="bottom" secondItem="H44-Wh-guE" secondAttribute="bottom" constant="25" id="GHm-jy-hvr"/>
+                        <constraint firstAttribute="bottom" secondItem="hMO-aN-aO6" secondAttribute="bottom" constant="140" id="Not-aS-dNG"/>
+                        <constraint firstItem="poy-On-10X" firstAttribute="top" secondItem="hMO-aN-aO6" secondAttribute="bottom" constant="18" id="WAn-Iv-vMO"/>
+                        <constraint firstItem="hMO-aN-aO6" firstAttribute="leading" secondItem="OVK-Ih-5Vt" secondAttribute="leading" constant="30" id="byY-if-866"/>
+                        <constraint firstItem="Ak5-Mw-FGW" firstAttribute="top" secondItem="OVK-Ih-5Vt" secondAttribute="top" constant="30" id="e5O-eB-Q8a"/>
+                        <constraint firstItem="H44-Wh-guE" firstAttribute="leading" secondItem="OVK-Ih-5Vt" secondAttribute="leading" constant="30" id="pnh-Mv-b9r"/>
+                        <constraint firstAttribute="trailing" secondItem="H44-Wh-guE" secondAttribute="trailing" constant="30" id="pxg-by-V7g"/>
+                        <constraint firstAttribute="trailing" secondItem="MT3-Au-2QQ" secondAttribute="trailing" constant="30" id="vRs-DM-DoP"/>
+                        <constraint firstItem="Ak5-Mw-FGW" firstAttribute="centerX" secondItem="OVK-Ih-5Vt" secondAttribute="centerX" id="zlx-jj-xnC"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="024-VA-x6w"/>
+            <color key="backgroundColor" white="0.0" alpha="0.80195082100000004" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="OVK-Ih-5Vt" firstAttribute="leading" secondItem="024-VA-x6w" secondAttribute="leading" constant="25" id="7r4-mD-xjd"/>
+                <constraint firstItem="024-VA-x6w" firstAttribute="bottom" secondItem="OVK-Ih-5Vt" secondAttribute="bottom" constant="25" id="IkA-qo-WR2"/>
+                <constraint firstItem="024-VA-x6w" firstAttribute="trailing" secondItem="OVK-Ih-5Vt" secondAttribute="trailing" constant="25" id="crZ-dm-XNZ"/>
+                <constraint firstItem="OVK-Ih-5Vt" firstAttribute="top" secondItem="024-VA-x6w" secondAttribute="top" constant="25" id="prF-XJ-uvV"/>
+            </constraints>
+            <connections>
+                <outlet property="btn_Check" destination="poy-On-10X" id="UBF-GM-NE6"/>
+                <outlet property="btn_Submit" destination="H44-Wh-guE" id="bsc-Uz-t6l"/>
+                <outlet property="txtView_Terms" destination="hMO-aN-aO6" id="Owp-KW-zRl"/>
+                <outlet property="view_Background" destination="OVK-Ih-5Vt" id="yPN-ph-i8q"/>
+            </connections>
+            <point key="canvasLocation" x="17.557251908396946" y="37.323943661971832"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="checked" width="50" height="50"/>
+        <image name="unchecked" width="50" height="50"/>
+    </resources>
+</document>

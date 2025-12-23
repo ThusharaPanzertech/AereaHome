@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="cellIdentifier" rowHeight="266" id="6Gh-NX-RQd" customClass="DefectsLogCell" customModule="Aerea_Manager" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="374" height="266"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="6Gh-NX-RQd" id="v7d-Yk-9Mo">
+                <rect key="frame" x="0.0" y="0.0" width="374" height="266"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AvT-HF-MNT">
+                        <rect key="frame" x="0.0" y="10" width="374" height="246"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="New Location" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="Qb5-ZC-Wlf">
+                                <rect key="frame" x="192" y="20" width="167" height="18"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.46666666670000001" green="0.43529411759999997" blue="0.43529411759999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Old Location" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="HiM-dg-3Ef">
+                                <rect key="frame" x="15" y="20" width="167" height="18"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.46666666670000001" green="0.43529411759999997" blue="0.43529411759999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="phV-yV-Mjz">
+                                <rect key="frame" x="15" y="40" width="167" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="uBm-p7-s1F"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LAZ-Hv-Emc">
+                                <rect key="frame" x="192" y="40" width="167" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="L26-Al-TLS"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Old Type" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="nz0-zW-iX3">
+                                <rect key="frame" x="15" y="76" width="167" height="18"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.46666666670000001" green="0.43529411759999997" blue="0.43529411759999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wOm-Dl-mC6">
+                                <rect key="frame" x="15" y="96" width="167" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="gWv-69-l3P"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Modification Time" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="LMu-b2-Xbw">
+                                <rect key="frame" x="15" y="132" width="167" height="18"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.46666666670000001" green="0.43529411759999997" blue="0.43529411759999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="u6L-5j-8PU">
+                                <rect key="frame" x="15" y="152" width="167" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="OFl-gB-Emb"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Defects Team Remarks" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="DkC-CN-yCH">
+                                <rect key="frame" x="15" y="188" width="166.33333333333334" height="18"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.46666666670000001" green="0.43529411759999997" blue="0.43529411759999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DaP-9W-a4V">
+                                <rect key="frame" x="15" y="214" width="344" height="20"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kG4-if-vB1">
+                                <rect key="frame" x="192" y="96" width="167" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="b7k-9f-cCf"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="New Type" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="Cdu-dX-Ir3">
+                                <rect key="frame" x="192" y="76" width="167" height="18"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.46666666670000001" green="0.43529411759999997" blue="0.43529411759999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vFt-B1-4rV">
+                                <rect key="frame" x="192" y="152" width="167" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="fG0-4L-zqC"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Modified By" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="Scl-5i-1Uk">
+                                <rect key="frame" x="192" y="132" width="167" height="18"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="15"/>
+                                <color key="textColor" red="0.46666666670000001" green="0.43529411759999997" blue="0.43529411759999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="DkC-CN-yCH" firstAttribute="top" secondItem="u6L-5j-8PU" secondAttribute="bottom" constant="16" id="25H-AC-NMs"/>
+                            <constraint firstItem="nz0-zW-iX3" firstAttribute="top" secondItem="phV-yV-Mjz" secondAttribute="bottom" constant="16" id="2Rt-pl-mqR"/>
+                            <constraint firstItem="vFt-B1-4rV" firstAttribute="trailing" secondItem="Scl-5i-1Uk" secondAttribute="trailing" id="2pV-c6-lZf"/>
+                            <constraint firstItem="vFt-B1-4rV" firstAttribute="top" secondItem="Scl-5i-1Uk" secondAttribute="bottom" constant="2" id="8i3-8e-sJt"/>
+                            <constraint firstItem="wOm-Dl-mC6" firstAttribute="trailing" secondItem="nz0-zW-iX3" secondAttribute="trailing" id="9DI-nz-CJa"/>
+                            <constraint firstItem="u6L-5j-8PU" firstAttribute="top" secondItem="LMu-b2-Xbw" secondAttribute="bottom" constant="2" id="9IV-51-EAE"/>
+                            <constraint firstItem="vFt-B1-4rV" firstAttribute="leading" secondItem="Scl-5i-1Uk" secondAttribute="leading" id="9VU-Vl-LaC"/>
+                            <constraint firstItem="LMu-b2-Xbw" firstAttribute="top" secondItem="wOm-Dl-mC6" secondAttribute="bottom" constant="16" id="9rJ-Zx-LvX"/>
+                            <constraint firstItem="nz0-zW-iX3" firstAttribute="top" secondItem="Cdu-dX-Ir3" secondAttribute="top" id="AbT-cb-PiO"/>
+                            <constraint firstItem="Qb5-ZC-Wlf" firstAttribute="leading" secondItem="HiM-dg-3Ef" secondAttribute="trailing" constant="10" id="AfV-q3-7yZ"/>
+                            <constraint firstItem="u6L-5j-8PU" firstAttribute="leading" secondItem="LMu-b2-Xbw" secondAttribute="leading" id="DRr-Ev-1Sc"/>
+                            <constraint firstItem="Scl-5i-1Uk" firstAttribute="leading" secondItem="Cdu-dX-Ir3" secondAttribute="leading" id="DZB-M9-uS8"/>
+                            <constraint firstItem="phV-yV-Mjz" firstAttribute="trailing" secondItem="HiM-dg-3Ef" secondAttribute="trailing" id="ESS-Ei-Lbc"/>
+                            <constraint firstItem="nz0-zW-iX3" firstAttribute="trailing" secondItem="phV-yV-Mjz" secondAttribute="trailing" id="Em0-Ws-ffF"/>
+                            <constraint firstItem="HiM-dg-3Ef" firstAttribute="top" secondItem="AvT-HF-MNT" secondAttribute="top" constant="20" id="GCE-iE-3tO"/>
+                            <constraint firstItem="DaP-9W-a4V" firstAttribute="leading" secondItem="DkC-CN-yCH" secondAttribute="leading" id="IJE-ek-AAp"/>
+                            <constraint firstItem="u6L-5j-8PU" firstAttribute="trailing" secondItem="LMu-b2-Xbw" secondAttribute="trailing" id="JdC-Gg-3nb"/>
+                            <constraint firstAttribute="trailing" secondItem="Qb5-ZC-Wlf" secondAttribute="trailing" constant="15" id="MF1-Ce-ElF"/>
+                            <constraint firstItem="nz0-zW-iX3" firstAttribute="leading" secondItem="AvT-HF-MNT" secondAttribute="leading" constant="15" id="Mzt-Hb-6yc"/>
+                            <constraint firstItem="LMu-b2-Xbw" firstAttribute="trailing" secondItem="wOm-Dl-mC6" secondAttribute="trailing" id="P7g-8c-gMV"/>
+                            <constraint firstItem="Scl-5i-1Uk" firstAttribute="trailing" secondItem="Cdu-dX-Ir3" secondAttribute="trailing" id="QOX-Kb-IJl"/>
+                            <constraint firstItem="kG4-if-vB1" firstAttribute="leading" secondItem="Cdu-dX-Ir3" secondAttribute="leading" id="Qms-od-qgk"/>
+                            <constraint firstItem="HiM-dg-3Ef" firstAttribute="width" secondItem="Qb5-ZC-Wlf" secondAttribute="width" id="RIW-6C-0VO"/>
+                            <constraint firstAttribute="trailing" secondItem="kG4-if-vB1" secondAttribute="trailing" constant="15" id="S7n-xs-dWc"/>
+                            <constraint firstItem="Qb5-ZC-Wlf" firstAttribute="top" secondItem="AvT-HF-MNT" secondAttribute="top" constant="20" id="U4d-us-n7Q"/>
+                            <constraint firstItem="phV-yV-Mjz" firstAttribute="top" secondItem="HiM-dg-3Ef" secondAttribute="bottom" constant="2" id="VaW-Ax-26o"/>
+                            <constraint firstItem="Scl-5i-1Uk" firstAttribute="top" secondItem="LMu-b2-Xbw" secondAttribute="top" id="VeI-ro-pT3"/>
+                            <constraint firstAttribute="trailing" secondItem="LAZ-Hv-Emc" secondAttribute="trailing" constant="15" id="Xbh-8X-fvl"/>
+                            <constraint firstItem="HiM-dg-3Ef" firstAttribute="leading" secondItem="AvT-HF-MNT" secondAttribute="leading" constant="15" id="bG8-9M-UcX"/>
+                            <constraint firstItem="kG4-if-vB1" firstAttribute="top" secondItem="Cdu-dX-Ir3" secondAttribute="bottom" constant="2" id="dri-zu-tjv"/>
+                            <constraint firstItem="Cdu-dX-Ir3" firstAttribute="leading" secondItem="LAZ-Hv-Emc" secondAttribute="leading" id="eCG-NG-OrE"/>
+                            <constraint firstAttribute="trailing" secondItem="DaP-9W-a4V" secondAttribute="trailing" constant="15" id="eho-lH-Qcq"/>
+                            <constraint firstItem="phV-yV-Mjz" firstAttribute="leading" secondItem="HiM-dg-3Ef" secondAttribute="leading" id="jEJ-ar-5Mk"/>
+                            <constraint firstItem="LAZ-Hv-Emc" firstAttribute="top" secondItem="Qb5-ZC-Wlf" secondAttribute="bottom" constant="2" id="jsM-II-aYc"/>
+                            <constraint firstItem="LMu-b2-Xbw" firstAttribute="leading" secondItem="wOm-Dl-mC6" secondAttribute="leading" id="kzJ-j9-8eo"/>
+                            <constraint firstItem="wOm-Dl-mC6" firstAttribute="leading" secondItem="nz0-zW-iX3" secondAttribute="leading" id="li6-sN-pBn"/>
+                            <constraint firstItem="kG4-if-vB1" firstAttribute="trailing" secondItem="Cdu-dX-Ir3" secondAttribute="trailing" id="p66-e2-MAW"/>
+                            <constraint firstItem="DkC-CN-yCH" firstAttribute="leading" secondItem="LMu-b2-Xbw" secondAttribute="leading" id="sct-4B-mGQ"/>
+                            <constraint firstItem="wOm-Dl-mC6" firstAttribute="top" secondItem="nz0-zW-iX3" secondAttribute="bottom" constant="2" id="uh7-2w-1bc"/>
+                            <constraint firstItem="DaP-9W-a4V" firstAttribute="top" secondItem="DkC-CN-yCH" secondAttribute="bottom" constant="2" id="waf-Oe-OcV"/>
+                            <constraint firstItem="LAZ-Hv-Emc" firstAttribute="leading" secondItem="Qb5-ZC-Wlf" secondAttribute="leading" id="yoM-wr-u37"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="AvT-HF-MNT" secondAttribute="bottom" constant="10" id="1p7-PT-bSw"/>
+                    <constraint firstItem="AvT-HF-MNT" firstAttribute="top" secondItem="v7d-Yk-9Mo" secondAttribute="top" constant="10" id="8YM-tH-8A2"/>
+                    <constraint firstItem="AvT-HF-MNT" firstAttribute="leading" secondItem="v7d-Yk-9Mo" secondAttribute="leading" id="931-gW-0ar"/>
+                    <constraint firstAttribute="trailing" secondItem="AvT-HF-MNT" secondAttribute="trailing" id="uMt-p2-hKZ"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="lbl_ModifiedBy" destination="vFt-B1-4rV" id="oFL-P7-Crz"/>
+                <outlet property="lbl_ModifiedOn" destination="u6L-5j-8PU" id="RmP-gJ-RHK"/>
+                <outlet property="lbl_NewLocation" destination="LAZ-Hv-Emc" id="U4s-AR-xJr"/>
+                <outlet property="lbl_NewType" destination="kG4-if-vB1" id="tQm-YI-MiB"/>
+                <outlet property="lbl_OldLocation" destination="phV-yV-Mjz" id="W0y-xj-3oN"/>
+                <outlet property="lbl_OldType" destination="wOm-Dl-mC6" id="O8W-5f-i5j"/>
+                <outlet property="lbl_Remarks" destination="DaP-9W-a4V" id="Zqn-9e-Emq"/>
+                <outlet property="view_Outer" destination="AvT-HF-MNT" id="sZT-3w-g5S"/>
+            </connections>
+            <point key="canvasLocation" x="-53.435114503816791" y="7.746478873239437"/>
+        </tableViewCell>
+    </objects>
+</document>
